@@ -1,0 +1,16 @@
+ 
+
+
+<div class="card col-6 mx-auto">
+    <div class="card-header d-flex justify-content-between text-align-center">
+        <h3>Customer Details</h3>
+        <button mat-raised-button color="primary" routerLink="/customer" routerLinkActive="active" >Back</button>
+    </div>
+    <div class="card-body">
+        <div class="" *ngIf="customer">
+            <p><label for="" class="fw-bold">Name : </label> {{customer.name}}</p>
+            <p><label for="" class="fw-bold">Email : </label> {{customer.email}}</p>
+            <p><label for="" class="fw-bold">Phone : </label> {{customer.phone}}</p>
+        </div>
+    </div>
+</div>

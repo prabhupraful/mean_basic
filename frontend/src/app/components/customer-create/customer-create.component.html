@@ -1,0 +1,45 @@
+<div class="text-center">
+    
+</div>
+<div class="col-10  mx-auto" >
+    <div class="card mx-auto">
+        <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
+            <h3 class="">Create New Customer</h3>
+            <button mat-raised-button color="primary" routerLink="/customer" routerLinkActive="active" >Back</button>
+        </div>
+        <div class="card-body">
+           <div class="mat-elevation-z2 p-2">
+               <form [formGroup]="form" (ngSubmit)="onSubmit()">
+                
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>Fill form name</mat-label>
+                    <input matInput placeholder="Enter customer Name" formControlName="name">
+                    <mat-icon matSuffix>person</mat-icon>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>Fill form email</mat-label>
+                    <input matInput placeholder="Enter customer Email" formControlName="email">
+                    <mat-icon matSuffix>mail</mat-icon>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>Fill form phone number</mat-label>
+                    <input matInput placeholder="Enter customer Phone number" formControlName="phone">
+                    <mat-icon matSuffix>call</mat-icon>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>Fill form phone number</mat-label>
+                    <input matInput placeholder="Enter customer Phone number" type="date" formControlName="date">
+                    <mat-icon matSuffix>date</mat-icon>
+                </mat-form-field>
+
+                <button mat-raised-button type="submit" class="btn btn-primary">save</button>
+                <button mat-raised-button type="reset" >cancel</button>
+
+               </form>
+           </div>
+        </div>
+    </div>
+</div>
